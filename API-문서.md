@@ -339,7 +339,7 @@
 
 ## 1-5. 주문취소
 
-- 주문취소
+- 주문취소(부분취소, 전체취소 가능)
 
 ### URL
 
@@ -351,7 +351,7 @@
 |--------------|------|----------|-----------------------------|
 | x-user-id    | header | true     |    사용자id    |
 | orderId    | url | true     | 주문id       |
-| cancelAmount    | body | true     | 취소금액       |
+| cancelAmount    | body | true     | 취소금액(특정상품 가격만큼 요청하면 부분취소)       |
 
 
 #### Request 예시
