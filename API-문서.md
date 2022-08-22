@@ -23,11 +23,14 @@
 
 | param        | type | required | description                 |
 |--------------|------|----------|-----------------------------|
-| displayDate    | url | true     | 전시날짜 ex)2022-08-23 00:00:        |
+| displayDate    | url | true     | 전시날짜 ex)2022-08-23 00:00:00        |
 
 
 #### Request 예시
+- `/api/products/2022-08-23 00:00:00`
 
+
+#### Response 예시
 ```json
 [
     {
@@ -59,8 +62,6 @@
     }
 ]
 ```
-
-#### Response 예시
 
 - 성공(200)
 
