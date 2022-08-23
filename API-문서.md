@@ -5,7 +5,7 @@
 | Product  | [상품조회](#1-1-상품조회)                      | GET   | /api/products/{displayDate}           |
 |          | [상품주문](#1-2-상품주문)                        | POST   | /api/order            |
 |          | [주문조회(n개월)](#1-3-주문조회)     | GET    | /api/history/period/{period}               |
-|          | [주문조회(start~end)](#1-4-주문조화) | GET    | /api/history/range/{startAt}/{endAt}              |
+|          | [주문조회(start~end)](#1-4-주문조회) | GET    | /api/history/range/{startAt}/{endAt}              |
 |          | [주문취소](#1-5-주문취소)            | DELETE    | /api/order/{orderId}      |
 
 
